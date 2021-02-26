@@ -1,6 +1,9 @@
 ### Welcome to the Assignment-1 wiki!
 1. Jenkins ทำงานได้หากมี Java ภายในเครื่องอยู่แล้ว หากยังไม่มีให้ทำการติดตั้ง Java version ที่ 8 หรือ 11 ก่อน
 2. ทำการดาวน์โหลด Jenkins ใน https://www.jenkins.io/download/ แล้ว Download Jenkins เลือก Generic Java package (.war)
+
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/13.PNG|width=500px]]
+
 3. ทำการติดตั้ง Jenkins โดยใช้คำสั่ง java -jar jenkins.war
 
 [[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/1.PNG|width=500px]]
@@ -25,9 +28,22 @@
 
 9. เมื่อกด Save แล้ว ทำการ build หากสำเร็จจะขึ้นไฟสีฟ้าดังนี้
 
-[[14]]
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/14.PNG|width=500px]]
 
 และเมื่อกดดูผลลัพธ์ที่ได้ใน #1 จะเป็นดังนี้
 
 [[https://github.com/KamonchatDeela/Assignment-1/blob/master/robotframework/02.PNG|width=500px]]
 
+10. ทำการ install plugins robot framework
+
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/16.PNG|width=500px]]
+
+11. ทำการ Compile code ที่เขียนด้วยภาษา Python และตั้งค่าการทำงานของ robot framework บน Jengins 
+
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/20.PNG|width=500px]]
+     
+12. ผลลัพธ์ที่ได้จากการทดสอบ
+
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/robotframework/04.PNG|width=500px]]
+
+[[https://github.com/KamonchatDeela/Assignment-1/blob/master/image_jenkins/18.PNG|width=500px]]
